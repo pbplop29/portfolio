@@ -76,21 +76,9 @@ export interface ProjectEntry {
 export const profile = {
   name: "Biplov Pokhrel",
   location: "Chemnitz, Germany",
-  taglineSoftware: {
-    en: "Backend engineer who ships, reviews, and occasionally argues with Kafka.",
-    de: "Backend-Entwickler, der ausliefert, reviewt und sich gelegentlich mit Kafka streitet.",
-  } as L,
-  taglineEmbedded: {
-    en: "Currently trading REST APIs for CAN buses and interrupt vectors.",
-    de: "Tauscht gerade REST-APIs gegen CAN-Busse und Interrupt-Vektoren ein.",
-  } as L,
-  heroIntro: {
-    en: "Software Engineer out of Bangalore, now doing a master's in Automotive Software Engineering in Chemnitz. I write backend systems and, lately, code that talks directly to silicon.",
-    de: "Software Engineer aus Bangalore, mache gerade einen Master in Automotive Software Engineering in Chemnitz. Ich schreibe Backend-Systeme und neuerdings auch Code, der direkt mit Silizium spricht.",
-  } as L,
-  heroCta: {
-    en: "Pick a lane below, same person, different register.",
-    de: "Wähle unten eine Spur, gleiche Person, anderes Register.",
+  intro: {
+    en: "Rourkela, Bangalore, Chemnitz. This is how I got here, and what I built along the way.",
+    de: "Rourkela, Bangalore, Chemnitz. So bin ich hierher gekommen und das habe ich unterwegs gebaut.",
   } as L,
   email: "biplov.tuchemnitz@gmail.com",
   emailAlt: "biplov.nitrkl@gmail.com",
