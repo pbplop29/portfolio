@@ -77,8 +77,8 @@ export const profile = {
   name: "Biplov Pokhrel",
   location: "Chemnitz, Germany",
   intro: {
-    en: "Rourkela, Bangalore, Chemnitz. This is how I got here, and what I built along the way.",
-    de: "Rourkela, Bangalore, Chemnitz. So bin ich hierher gekommen und das habe ich unterwegs gebaut.",
+    en: "From Dang to Chemnitz, via Kathmandu, Rourkela and Bangalore. This is how I got here, and what I built along the way.",
+    de: "Von Dang nach Chemnitz, über Kathmandu, Rourkela und Bangalore. So bin ich hierher gekommen und das habe ich unterwegs gebaut.",
   } as L,
   email: "biplov.tuchemnitz@gmail.com",
   emailAlt: "biplov.nitrkl@gmail.com",
@@ -169,9 +169,9 @@ export const experience: ExperienceEntry[] = [
     ],
     skills: ["Java", "Spring Boot", "Spring WebFlux", "Apache NiFi", "Apache Superset", "Kibana", "Grafana", "Git", "Jira", "Jenkins", "Docker"],
     documents: [
-      { label: { en: "Experience Letter", de: "Arbeitszeugnis" }, file: "/docs/lowes-experience-letter.pdf" },
-      { label: { en: "Spot Award", de: "Spot Award" }, file: "/docs/lowes-spot-award-certificate.pdf" },
-      { label: { en: "Table Tennis Certificate", de: "Tischtennis-Zertifikat" }, file: "/docs/lowes-table-tennis-certificate.pdf" },
+      { label: { en: "Experience Letter", de: "Arbeitszeugnis" }, file: "/docs/LowesExperienceLetter_BiplovPokhrel.pdf" },
+      { label: { en: "Spot Award", de: "Spot Award" }, file: "/docs/LowesSpotAward_BiplovPokhrel.pdf" },
+      { label: { en: "Table Tennis Certificate", de: "Tischtennis-Zertifikat" }, file: "/docs/LowesTableTennisCertificate_BiplovPokhrel.pdf" },
     ],
   },
   {
@@ -245,9 +245,9 @@ export const experience: ExperienceEntry[] = [
     ],
     skills: ["Java", "Spring Boot", "Spring WebFlux", "React", "HTML", "CSS", "Tailwind", "Storybook", "PostgreSQL", "MongoDB", "Apache Kafka", "Apache Camel", "Apache NiFi", "JUnit", "Mockito", "Cypress", "Karate", "Jest", "Docker", "Kubernetes", "Jenkins", "Sonar", "Snyk", "Git", "Jira", "Postman", "Swagger/OpenAPI", "RapidAPI", "JavaScript"],
     documents: [
-      { label: { en: "Experience Letter", de: "Arbeitszeugnis" }, file: "/docs/lowes-experience-letter.pdf" },
-      { label: { en: "Spot Award", de: "Spot Award" }, file: "/docs/lowes-spot-award-certificate.pdf" },
-      { label: { en: "Table Tennis Certificate", de: "Tischtennis-Zertifikat" }, file: "/docs/lowes-table-tennis-certificate.pdf" },
+      { label: { en: "Experience Letter", de: "Arbeitszeugnis" }, file: "/docs/LowesExperienceLetter_BiplovPokhrel.pdf" },
+      { label: { en: "Spot Award", de: "Spot Award" }, file: "/docs/LowesSpotAward_BiplovPokhrel.pdf" },
+      { label: { en: "Table Tennis Certificate", de: "Tischtennis-Zertifikat" }, file: "/docs/LowesTableTennisCertificate_BiplovPokhrel.pdf" },
     ],
   },
   {
@@ -286,7 +286,7 @@ export const experience: ExperienceEntry[] = [
     ],
     skills: ["Python", "PyTorch", "OpenCV", "Photogrammetry", "Camera Calibration", "NumPy", "Matplotlib"],
     documents: [
-      { label: { en: "Internship Certificate", de: "Praktikumszertifikat" }, file: "/docs/drdo-internship-certificate.pdf" },
+      { label: { en: "Internship Certificate", de: "Praktikumszertifikat" }, file: "/docs/DRDOInternshipCertificate_BiplovPokhrel.pdf" },
     ],
   },
 ];
@@ -316,7 +316,7 @@ export const education: EducationEntry[] = [
       "C",
     ],
     documents: [
-      { label: { en: "Transcript", de: "Notenübersicht" }, file: "/docs/msc-transcript.pdf" },
+      { label: { en: "Transcript", de: "Notenübersicht" }, file: "/docs/MScTranscript_BiplovPokhrel.pdf" },
     ],
   },
   {
@@ -335,10 +335,10 @@ export const education: EducationEntry[] = [
     },
     skills: ["C++", "React", "Firebase"],
     documents: [
-      { label: { en: "Degree", de: "Urkunde" }, file: "/docs/btech-degree.pdf" },
-      { label: { en: "Migration Certificate", de: "Migrationszertifikat" }, file: "/docs/btech-migration-certificate.pdf" },
-      { label: { en: "Transcript", de: "Notenübersicht" }, file: "/docs/btech-transcript.pdf" },
-      { label: { en: "Thesis", de: "Abschlussarbeit" }, file: "/docs/btech-thesis.pdf" },
+      { label: { en: "Degree", de: "Urkunde" }, file: "/docs/BTechDegree_BiplovPokhrel.pdf" },
+      { label: { en: "Migration Certificate", de: "Migrationszertifikat" }, file: "/docs/BTechMigrationCertificate_BiplovPokhrel.pdf" },
+      { label: { en: "Transcript", de: "Notenübersicht" }, file: "/docs/BTechTranscript_BiplovPokhrel.pdf" },
+      { label: { en: "Thesis", de: "Abschlussarbeit" }, file: "/docs/BTechThesis_BiplovPokhrel.pdf" },
     ],
   },
 ];
@@ -517,7 +517,7 @@ export const projects: ProjectEntry[] = [
       },
     ],
     skills: ["Automotive Sensor Systems", "Neurocomputing"],
-    links: [{ label: "Read Paper", href: "/docs/automotive-sensor-systems-paper.pdf" }],
+    links: [{ label: "Read Paper", href: "/docs/SensorSystemsPaper_BiplovPokhrel.pdf" }],
     featured: true,
   },
   {
@@ -647,7 +647,7 @@ export const languages: { name: L; level: string; documents?: DocumentLink[] }[]
   {
     name: { en: "English", de: "Englisch" },
     level: "C2",
-    documents: [{ label: { en: "IELTS Certificate", de: "IELTS-Zertifikat" }, file: "/docs/ielts-certificate.pdf" }],
+    documents: [{ label: { en: "IELTS Certificate", de: "IELTS-Zertifikat" }, file: "/docs/IELTSCertificate_BiplovPokhrel.pdf" }],
   },
   { name: { en: "German", de: "Deutsch" }, level: "B1" },
 ];

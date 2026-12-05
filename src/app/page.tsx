@@ -1,11 +1,5 @@
-import Intro from "@/components/Intro";
-import Timeline from "@/components/Timeline";
+import Journey from "@/components/Journey";
 
 export default function Home() {
-  return (
-    <main>
-      <Intro />
-      <Timeline />
-    </main>
-  );
+  return <Journey />;
 }
